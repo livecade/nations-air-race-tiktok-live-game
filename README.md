@@ -1,10 +1,10 @@
 # Nations Air Race - Interactive TikTok Live Game
 
-> Your chat picks a country and gifts its plane to the finish.
+> Every country has its gift, and every gift pushes its plane.
 
 ![Nations Air Race](thumbnail.webp)
 
-Countries race their planes low through a canyon, over the sea and between towers. Viewers join a country with a comment, and every gift pushes its plane while the sender's profile photo rides on it.
+Countries race their planes low through a canyon, over the sea and between towers. Every plane carries a gift of its own: that gift makes it shoot ahead with the sender's profile photo on it, and the leading country's song plays.
 
 **[Play Nations Air Race on Livecade](https://livecade.io/games/nations-air-race/?utm_source=github&utm_medium=readme&utm_campaign=nations-air-race)** - runs as a single browser source in OBS, Streamlabs, or TikTok LIVE Studio. Nothing for viewers to install.
 
@@ -14,27 +14,25 @@ Viewers take part with the actions TikTok already gives them: **comments**, **gi
 
 | Action | What it does |
 | --- | --- |
-| **Join a country** | The viewer flies for the country they choose. A comment with its number or name does it by default |
+| **Push a country** | Its plane shoots ahead with the sender's photo on it, 50 meters a coin. Each country has a gift of its own |
+| **Dive** | What ten coins for one country within eight seconds become |
+| **Sonic Boom** | Through the sound barrier, at every fifty coins |
 | **Tailwind** | Wind from behind. 20 likes are 20 meters and a follow is 40 by default |
-| **Engine Kick** | The engines light for 50 meters. A Rose by default |
-| **Dive** | A dive down to the water, 500 meters. A Rosa by default |
-| **Barrel Roll** | A roll through a row of rings, 1,500 meters. A Doughnut by default |
-| **Sonic Boom** | Through the sound barrier, 5,000 meters. A Hand Heart by default |
-| **Formation** | Four golden planes with the sender's photo fly the plane to the front, and one win more. A Money Gun by default |
+| **Type a country** | A comment with its number, name or flag gives it 10 meters for free, once every ten seconds for each viewer |
 
 ## How it works
 
-### Join a country
+### A gift for each plane
 
-One comment with the country's number, its name or its flag emoji. Every gift and like after that goes to its plane.
+The gift is shown on the plane it pushes, so everybody sees at a glance which one is for their country.
 
 ### Your photo on the plane
 
-The profile photo of whoever sent the last gift rides on the plane, large enough to know the face on a phone.
+While a push runs, the sender's profile photo takes the place of the gift, large enough to know the face on a phone.
 
-### Six moves
+### Boosts that grow
 
-From a tailwind to a sonic boom, every move is an exact number of meters. Any other gift plays the move for its price.
+Gifts for one country sent close together count as one. Ten coins are a dive, fifty a sonic boom.
 
 ### Win after win
 
@@ -42,19 +40,23 @@ The first plane over the line wins. Every country's wins are counted across your
 
 ## About the game
 
-Two to eight racing planes in the colors of their countries fly low over the water, with a flag on every wing. Somebody in your chat sends a gift, their profile photo flies onto the plane, the engines light and it dives past two rivals with a trail of smoke in its flag's colors. The first country over the finish line wins, smoke fireworks go up, and the next race starts by itself.
+Two to eight racing planes in the colors of their countries fly low over the water, with a flag on every wing and a gift on every tail. Somebody in your chat sends the gift of their country, their profile photo flies onto the plane, the engines light and it shoots past two rivals with a trail of smoke in its flag's colors. The first country over the finish line wins, smoke fireworks go up, and the next race starts by itself.
 
-### One comment to join
+### One gift for each country
 
-Every country has a number, shown next to its flag on screen. A viewer types that number, or the country's name in any of thirteen languages, and flies for it from then on. Everything they send goes to that plane. A viewer who sends a gift before choosing gets the country in last place, so no gift is lost.
+Every plane shows the gift that pushes it, so nobody has to join first or learn a list. Out of the box a Rose is for the United States, a Football for Brazil, a Heart Me for Saudi Arabia, a GG for Indonesia, a Heart for Turkey and a Coffee for Mexico, and each of them costs one coin. You choose the countries and the gift of each one.
 
-### Every gift has a distance
+### Small gifts add up
 
-The race is 10,000 meters, and every gift is worth an exact number of them, shown next to the sender's name. A Rose is an engine kick of 50 meters. A Rosa is a dive of 500, a Doughnut a barrel roll through rings for 1,500, and a Hand Heart breaks the sound barrier for 5,000. A Money Gun brings four golden planes with the sender's photo on each of them, and a whole win for the country.
+A coin is 50 meters, whatever the gift. Gifts for one country within eight seconds of each other count together, whoever sends them: ten coins become a dive, and every fifty a sonic boom that breaks the sound barrier. A chat full of small gifts sees the same big moments as one big gift.
+
+### A song for the leader
+
+When a country takes the lead, its song starts, and it plays until another country has passed it. Six countries come with a ready song, and you can upload one of your own for every country. For a country without a song, your own playlist plays.
 
 ### Every push helps
 
-A gift only ever pushes the sender's own country, and no plane is held back. It is a race. There are no weapons, and nobody crashes.
+A gift only ever pushes a plane forward, and none is held back. It is a race. There are no weapons, and nobody crashes.
 
 ### Three places, no waiting
 
@@ -64,16 +66,17 @@ The course runs through a red canyon, out over the open sea and in between the t
 
 <img src="stream.webp" alt="Nations Air Race running on a TikTok Live" width="320">
 
-[Watch Nations Air Race gameplay](https://cdn.livecade.io/games/nations-air-race.mp4)
+[Watch Nations Air Race gameplay](https://cdn.livecade.io/games/nations-air-race-v2.mp4)
 
 ## What you can configure
 
 - **Language** - Thirteen languages for everything on screen, country names included
-- **Countries** - Two to eight, in any order. One plane each
+- **Countries** - Two to eight, each with a gift and a song of its own
 - **Race length** - 5, 10, 20 or 50 km. 10 km take about 90 seconds with no gifts, and gifts make a race shorter
 - **Place** - Canyon, open sea and city in turns (the default), or only one of them
-- **Other gifts** - Gifts without a trigger push the sender's plane too, 50 meters a coin. You can turn it off
-- **Amounts** - How many meters or wins each trigger is worth, set on the trigger itself
+- **Type to boost** - The small free push for typing a country. You can turn it off
+- **Country songs** - The leader's song plays. Turn it off to hear only your own playlist
+- **Other gifts** - A gift that belongs to no country pushes the one its sender backed last. A new sender pushes the country in last place. You can turn it off
 - **Colors** - The text, accent and panel colors of everything on screen
 - **Stream layout** - The game alone, or lower on the screen with room for your camera on top
 
@@ -84,23 +87,30 @@ English, Spanish, Portuguese, French, German, Italian, Indonesian, Arabic, Turki
 ## FAQ
 
 <details>
-<summary><strong>How do viewers join a country in Nations Air Race?</strong></summary>
+<summary><strong>How do viewers push their country in Nations Air Race?</strong></summary>
 
-They type the number shown next to its flag, or its name in any of the thirteen languages. They join once, and everything they send from then on goes to that plane. Typing another number moves them. A viewer who sends a gift first is put on the country in last place.
+With the gift shown on its plane. Nobody has to join first. Typing the country's number, or its name in any of the thirteen languages, gives it a small free push too, and the viewer's likes then go to that country.
 
 </details>
 
 <details>
 <summary><strong>What does a gift do?</strong></summary>
 
-It moves a plane by an exact distance, 50 meters for every coin unless you change it. A Rose is an engine kick, a Rosa a dive, a Doughnut a barrel roll and a Hand Heart a sonic boom. A Money Gun is worth a whole win. Any other gift plays the move for its price.
+It moves the plane 50 meters for every coin. Gifts for the same country within eight seconds count together: ten coins are a dive, and every fifty a sonic boom. A single gift of 500 coins takes the plane to the front and is worth a whole win.
+
+</details>
+
+<details>
+<summary><strong>Can I use my own songs?</strong></summary>
+
+Yes. Every country has a song button next to its gift, where you upload a song of your own. The United States, Brazil, Saudi Arabia, Indonesia, Turkey and Mexico come with a ready one.
 
 </details>
 
 <details>
 <summary><strong>Can viewers slow down another country?</strong></summary>
 
-No. Every gift only pushes the sender's own country. There are no weapons and no crashes.
+No. Every gift only pushes a plane forward. There are no weapons and no crashes.
 
 </details>
 
